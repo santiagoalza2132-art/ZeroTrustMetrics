@@ -1,0 +1,21 @@
+[project]
+name = "zerotrustmetrics"
+version = "0.1.0"
+description = "Sistema de métricas para evaluar controles de identidad, datos y acceso."
+requires-python = ">=3.10"
+authors = [{name = "K3I0101", email = "k3i0101.sa@gmail.com"}]
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+zerotrustmetrics = "zerotrustmetrics.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
